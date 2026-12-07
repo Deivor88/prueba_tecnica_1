@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portafolio Profesional | landing page</title>
+  <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+  <header class="site-header" id="inicio">
+    <div class="container site-header__inner">
+      <a class="brand" href="#inicio">
+        <span class="brand__mark" aria-hidden="true">Ω</span>Consultoria de Software
+      </a>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#plataforma">Plataforma</a>
+        <a href="#soluciones">Soluciones</a>
+        <a href="#clientes">Clientes</a>
+        <a href="#recursos">Recursos</a>
+      </nav>
+      <a class="button button--small" href="#contacto">Contacto</a>
+    </div>
+  </header>
+
+ <main class="main-content">
+
+    <section class="hero section-space" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div>
+          <h1 id="hero-title">Consultoría profesional para tu aplicación y software</h1>
+          <p class="hero__text">
+            Desarrollador de software enfocado en construir soluciones web limpias, funcionales y escalables</p>
+
+          <div class="hero__actions">
+            <a class="button" href="#contacto">Contacto</a>
+          </div>
+        </div>
+        
+        <div>
+          <img src="img/foto_perfil.png" alt="Foto de perfil profesional" class="hero__image-placeholder" role="img" aria-label="Espacio vacío para la imagen principal"> 
+        </div>
+      </div>
+    </section>
+
+    <section class="brands-marquee" aria-label="Marcas y empresas">
+  <div class="brands-track">
+    <!-- Grupo 1 de marcas -->
+    <div class="brands-group">
+      <span class="brand-item">LOGOIPSUM</span>
+      <span class="brand-item">LOTO</span>
+      <span class="brand-item">Logolpsum</span>
+      <span class="brand-item">LOGOPSUM</span>
+      <span class="brand-item">Logolpsum</span>
+    </div>
+
+    <!-- Grupo duplicado para que el scroll infinito sea continuo -->
+    <div class="brands-group" aria-hidden="true">
+      <span class="brand-item">LOGOIPSUM</span>
+      <span class="brand-item">LOTO</span>
+      <span class="brand-item">Logolpsum</span>
+      <span class="brand-item">LOGOPSUM</span>
+      <span class="brand-item">Logolpsum</span>
+    </div>
+  </div>
+</section>
+
+  <!-- 1. SECCIÓN DE SERVICIOS -->
+  <section class="services-section" id="services">
+    <div class="container services-layout">
+      <div class="services-intro">
+        <h2 class="section-title">Cosas que hago por ti y que, sencillamente, mejoran tu software</h2>
+        <p class="section-description">
+          Construir buen software no se trata de acertar a la primera, sino de tener la disciplina para depurar lo que falla, la mente abierta para aprender lo que aún no dominas y la determinación de seguir mejorando hasta que la solución funcione de verdad</p>
+        <a href="#all-services" class="btn-outline">Ver todos los Servicios</a>
+      </div>
+
+      <!-- Columna derecha: cuadrícula 2x2 de tarjetas -->
+           <!-- Tarjeta 1 -->
+      <div class="services-grid">
+        <article class="service-card service-card--featured">
+          <div class="service-icon" aria-hidden="true">&lt;/&gt;</div>
+          <h3>Codigo General</h3>
+          <p>Construir buen software no se trata de acertar a la primera, sino de tener la disciplina para depurar lo que falla, la mente abierta para aprender lo que aún no dominas y la determinación de seguir mejorando hasta que la solución funcione de verdad</p>
+          <a href="#" class="service-link">Read more &rarr;</a>
+        </article>
+
+        <!-- Tarjeta 2 -->
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true">&#8734;</div>
+          <h3>Sistemas de Código</h3>
+          <p>Construir buen software no se trata de acertar a la primera, sino de tener la disciplina para depurar lo que falla, la mente abierta para aprender lo que aún no dominas y la determinación de seguir mejorando hasta que la solución funcione de verdad.
+          </p>
+          <a href="#" class="service-link">Read more &rarr;</a>
+        </article>
+
+        <!-- Tarjeta 3 -->
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true">&#9874;</div>
+          <h3>DevOps</h3>
+          <p>Construir buen software no se trata de acertar a la primera, sino de tener la disciplina para depurar lo que falla, la mente abierta para aprender lo que aún no dominas y la determinación de seguir mejorando hasta que la solución funcione de verdad</p>
+          <a href="#" class="service-link">Read more &rarr;</a>
+        </article>
+
+        <!-- Tarjeta 4 -->
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true">&#9881;</div>
+          <h3>Consultoría Ágil</h3>
+          <p>Construir buen software no se trata de acertar a la primera, sino de tener la disciplina para depurar lo que falla, la mente abierta para aprender lo que aún no dominas y la determinación de seguir mejorando hasta que la solución funcione de verdad</p>
+          <a href="#" class="service-link">Read more &rarr;</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. SECCIÓN DE PROCESO (01 - 04) -->
+  <section class="process-section" id="process">
+    <div class="container">
+      <header class="process-header">
+        <h2 class="section-title">Proceso probado para el éxito</h2>
+        <p class="section-subtitle">Te ayudamos en cada paso del camino</p>
+      </header>
+
+      <div class="process-steps">
+        <div class="step-item">
+          <span class="step-number">01</span>
+          <div class="step-marker"></div>
+          <h3>Contactame</h3>
+          <p>Escríbeme y cuéntame tu idea, qué problema quieres resolver y en qué plazos lo necesitas</p>
+        </div>
+
+        <div class="step-item">
+          <span class="step-number">02</span>
+          <div class="step-marker"></div>
+          <h3>Análisis</h3>
+          <p>Revisamos los requisitos, definimos el alcance técnico y proponemos la mejor solución</p>
+        </div>
+
+        <div class="step-item">
+          <span class="step-number">03</span>
+          <div class="step-marker"></div>
+          <h3>Desarrollo</h3>
+          <p>Construyo el software con código limpio, avances visibles y comunicación constante</p>
+        </div>
+
+        <div class="step-item">
+          <span class="step-number">04</span>
+          <div class="step-marker"></div>
+          <h3>Pruebas &amp; resultados</h3>
+          <p>Probamos que todo funcione bien, ajustamos detalles y dejamos el proyecto listo para usar</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+  <section class="testimonials-marquee" aria-label="Testimonios de clientes">
+    <div class="container">
+      <div class="testimonials-header">
+        <h2 class="section-title">No te quedes solo con mi palabra</h2>
+        <div class="carousel-controls">
+          <span class="carousel-badge" aria-hidden="true">&lsaquo;</span>
+          <span class="carousel-badge" aria-hidden="true">&rsaquo;</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cortina animada -->
+    <div class="testimonials-viewport">
+      <div class="testimonials-track">
+        <!-- Grupo 1 -->
+        <div class="testimonials-group">
+
+          <!-- Testimonio 1 -->
+          <article class="testimonial-slide">
+            <div class="testimonial-text-box">
+              <p class="testimonial-quote">
+                "Entendió exactamente lo que necesitaba para mi plataforma desde el primer día. Entregó un código limpio, rápido y sin complicaciones, siempre manteniendo una comunicación súper clara."
+              </p>
+              <div class="testimonial-author">
+                <strong>Laura Gómez</strong>
+                <span>Fundadora de Studio Web</span>
+              </div>
+            </div>
+            <div class="testimonial-image-box">
+              <img
+                src="img/testimonio1.png"
+                alt="Laura Gómez, Fundadora de Studio Web"
+              />
+            </div>
+          </article>
+
+          <!-- Testimonio 2 -->
+          <article class="testimonial-slide">
+            <div class="testimonial-text-box">
+              <p class="testimonial-quote">
+                "Trabajar con él marcó un antes y un después en nuestro sistema. Resolvió cuellos de botella técnicos en tiempo récord y dejó la aplicación mucho más estable y fácil de escalar."
+              </p>
+              <div class="testimonial-author">
+                <strong>Andrés Morales</strong>
+                <span>Líder de Producto</span>
+              </div>
+            </div>
+            <div class="testimonial-image-box">
+              <img
+                src="img/testimonio2.png"
+                alt="Andrés Morales, Líder de Producto"
+              />
+            </div>
+          </article>
+
+          <!-- Testimonio 3 -->
+          <article class="testimonial-slide">
+            <div class="testimonial-text-box">
+              <p class="testimonial-quote">
+                "Se integró perfectamente con nuestro equipo y elevó la calidad de todo el desarrollo. Su enfoque ágil y atención al detalle nos permitieron lanzar el proyecto antes de lo previsto."
+              </p>
+              <div class="testimonial-author">
+                <strong>Equipo de Operaciones</strong>
+                <span>TechNova Solutions</span>
+              </div>
+            </div>
+            <div class="testimonial-image-box">
+              <img
+                src="img/testimonio3.png"
+                alt="Equipo de Operaciones de TechNova Solutions"
+              />
+            </div>
+          </article>
+        </div>
+
+        <!-- Grupo 2 (Duplicado para bucle infinito continuo sin saltos) -->
+        <div class="testimonials-group" aria-hidden="true">
+          <!-- Testimonio 1 -->
+          <article class="testimonial-slide">
+            <div class="testimonial-text-box">
+              <p class="testimonial-quote">
+                "Entendió exactamente lo que necesitaba para mi plataforma desde el primer día. Entregó un código limpio, rápido y sin complicaciones, siempre manteniendo una comunicación súper clara."
+              </p>
+              <div class="testimonial-author">
+                <strong>Laura Gómez</strong>
+                <span>Fundadora de Studio Web</span>
+              </div>
+            </div>
+            <div class="testimonial-image-box">
+              <img src="img/testimonio1.png" alt="" />
+            </div>
+          </article>
+
+          <!-- Testimonio 2 -->
+          <article class="testimonial-slide">
+            <div class="testimonial-text-box">
+              <p class="testimonial-quote">
+                "Trabajar con él marcó un antes y un después en nuestro sistema. Resolvió cuellos de botella técnicos en tiempo récord y dejó la aplicación mucho más estable y fácil de escalar."
+              </p>
+              <div class="testimonial-author">
+                <strong>Andrés Morales</strong>
+                <span>Líder de Producto</span>
+              </div>
+            </div>
+            <div class="testimonial-image-box">
+              <img src="img/testimonio2.png" alt="" />
+            </div>
+          </article>
+
+          <!-- Testimonio 3 -->
+          <article class="testimonial-slide">
+            <div class="testimonial-text-box">
+              <p class="testimonial-quote">
+                "Se integró perfectamente con nuestro equipo y elevó la calidad de todo el desarrollo. Su enfoque ágil y atención al detalle nos permitieron lanzar el proyecto antes de lo previsto."
+              </p>
+              <div class="testimonial-author">
+                <strong>Equipo de Operaciones</strong>
+                <span>TechNova Solutions</span>
+              </div>
+            </div>
+            <div class="testimonial-image-box">
+              <img src="img/testimonio3.png" alt="" />
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+</footer>
+</main>
